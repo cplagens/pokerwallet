@@ -1,0 +1,15 @@
+{
+  "name": "pokerwallet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline Texas Hold'em chip wallet for up to 4 players. A web app (PWA) without a server.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve@14 src -l 8080",
+    "test": "node --test \"test/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

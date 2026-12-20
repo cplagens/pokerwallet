@@ -1,0 +1,14 @@
+# Dependencies and output
+node_modules/
+coverage/
+
+# Local settings and secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <!-- GitHub Pages cannot send headers, so the CSP lives here -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>PokerWallet</title>
+    <meta
+      name="description"
+      content="Chips instead of cash: manage the virtual money of up to 4 Texas Hold'em players on one device. Offline, no account, no ads, no tracking."
+    />
+    <meta name="theme-color" content="#0b3d2e" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PokerWallet" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/logo.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="styles/app.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <main id="app" aria-live="polite"></main>
+    <noscript>PokerWallet needs JavaScript.</noscript>
+  </body>
+</html>
